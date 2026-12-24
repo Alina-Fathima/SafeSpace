@@ -1,0 +1,4 @@
+streamlit
+pymongo
+redis
+python-dotenv
